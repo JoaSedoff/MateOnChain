@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+.env
+*.log
+.DS_Store
+frontend/dist/
+frontend/node_modules/
+frontend/.env
+frontend/src/contracts/MateOnChainRegistry.json
